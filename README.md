@@ -87,18 +87,27 @@ Trade-off: Extra cost for cloud storage.
 # 6. Unique Extensions (for Selection Edge)
 
 ## To make this project stand out:
+
 🎚 Adaptive Difficulty → AI adjusts script complexity (school vs college).
+
 🌍 Domain-Specific Modules → GIS, Space Tech, Data Structures.
+
 🎛 Interactive Delivery → Pause, zoom, or get text explanation.
+
 🧑‍🎓 Personalized Learning Path → Recommend next video using graph traversal.
 
 # 7. Final Solution Summary
 
 This system:
+
 ✔ Builds a Knowledge Graph of educational content.
+
 ✔ Uses AI (RAG + Templates) to generate accurate slides & scripts.
+
 ✔ Automates Manim video generation with narration.
+
 ✔ Provides scalable storage & delivery for students.
+
 ✔ Can expand to multiple domains (STEM, GIS, Space Tech).
 
 👉 Result: An end-to-end pipeline that reduces manual effort in creating animated educational videos while making learning engaging and personalized.
